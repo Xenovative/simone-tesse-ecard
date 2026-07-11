@@ -52,7 +52,6 @@ body {
   border-radius: 50%;
   overflow: hidden;
   border: 3px solid var(--gold-muted);
-  box-shadow: 0 0 32px rgba(212, 175, 55, 0.2);
   background: var(--card);
 }
 
@@ -62,6 +61,7 @@ body {
   height: 100%;
   object-fit: cover;
   object-position: center center;
+  transform: scale(1.08);
 }
 
 .name {
@@ -236,8 +236,8 @@ body {
   }
 
   .profile-wrap {
-    width: 280px;
-    height: 280px;
+    width: 170px;
+    height: 170px;
   }
 }
 
