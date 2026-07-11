@@ -45,15 +45,15 @@ body {
 .profile-wrap {
   display: flex;
   justify-content: center;
-  margin-bottom: 18px;
-  width: 155px;
-  height: 155px;
-  margin-left: auto;
-  margin-right: auto;
+  align-items: center;
+  width: min(72vw, 280px);
+  height: min(72vw, 280px);
+  margin: 0 auto 20px;
   border-radius: 50%;
   overflow: hidden;
-  border: 2px solid var(--gold-muted);
-  box-shadow: 0 0 28px rgba(212, 175, 55, 0.18);
+  border: 3px solid var(--gold-muted);
+  box-shadow: 0 0 32px rgba(212, 175, 55, 0.2);
+  background: var(--card);
 }
 
 .profile-photo {
@@ -62,7 +62,6 @@ body {
   height: 100%;
   object-fit: cover;
   object-position: center center;
-  transform: scale(1.08);
 }
 
 .name {
@@ -237,8 +236,8 @@ body {
   }
 
   .profile-wrap {
-    width: 170px;
-    height: 170px;
+    width: 280px;
+    height: 280px;
   }
 }
 
